@@ -1,5 +1,10 @@
 import Bow from './Bow';
 
 export default class LongBow extends Bow {
-  // Пустой класс
+  constructor() {
+    super();
+    this.name = 'Длинный лук';
+    this.attack = 15;
+    this.range = 4;
+  }
 }

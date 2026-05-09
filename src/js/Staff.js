@@ -1,5 +1,7 @@
 import Weapon from './Weapon';
 
 export default class Staff extends Weapon {
-  // Пустой класс
+  constructor() {
+    super('Посох', 8, 300, 2);
+  }
 }
